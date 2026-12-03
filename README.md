@@ -292,4 +292,4 @@ https://dsgtq5sngxkde.cloudfront.net/sindonews/index.m3u8
 https://dsgtq5sngxkde.cloudfront.net/visionprime/index.m3u8
 
 #EXTINF:-1 tvg-id="Entertainment.id@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://static.wikia.nocookie.net/logo-tv/images/b/b1/Ent_%282020%29.png/revision/latest?cb=20210401065932"
-#EXTINF:-1 https://tv.ngebutz.my.id/live/2359819BA55280038B6D0B1419EAFD37/5.ts
+#EXTINF:-1 tvg-id="TVKids.id@SD" tvg-url="https://tv.ngebutz.my.id/live/2359819BA55280038B6D0B1419EAFD37/5.ts
